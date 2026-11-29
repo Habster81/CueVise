@@ -19,13 +19,6 @@ Prepare video, audio and still images in a clear cue list, build linked timeline
 
 Open this repository's **Releases** page and expand **Assets** for the version you want.
 
-| Download | Purpose |
-| --- | --- |
-| `habster-cuevise-Setup-0.1.28.exe` | Windows x64 application installer; includes Habster Testlab and the manuals. |
-| `HabsterBenchmark-0.1.15.zip` | Portable tester for evaluating your media and output setup. |
-| `habster-cuevise-0.1.0.tgz` | Bitfocus Companion module; import it through Companion's module management. |
-| `SHA256SUMS.txt` | Checksums for verifying the release downloads. |
-
 Run the installer, create a project, configure **Screens / Outputs** and the project defaults, then load your media. Select a cue and use **GO** to start playback. Double-click a cue to open its timeline.
 
 Projects and templates are user data and are kept separate from the installed application. Keep a copy of important show files before changing your event setup.
@@ -53,12 +46,6 @@ Unpack the complete benchmark ZIP and run `dist/HabsterBenchmark.exe`. No CueVis
 Use **Focused validation** to check the intended outputs before running the longer **Event** profile. The detected output plan determines the duration. Keep the laptop on mains power and use the displays, drivers and network configuration intended for the event.
 
 Habster Testlab, included with the CueVise installer, provides test signals for **sACN, Art-Net and MIDI**.
-
-## Release status
-
-**0.1.28 is a pre-release for practical evaluation.** Performance depends on your media, hardware and output setup; a successful reference test is not a guarantee for every device or show.
-
-Intermittent frame gaps remain under investigation with two simultaneous monitor outputs. Validate the intended hardware, media, output resolution, show duration and physical audio/video synchronisation before live use. Additional independent player instances are not currently available in the interface.
 
 ## Feedback and support
 
