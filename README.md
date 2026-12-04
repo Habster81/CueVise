@@ -12,7 +12,7 @@ Prepare video, audio and still images in a clear cue list, build linked timeline
 - **Edit linked timelines:** arrange audio and video tracks, set IN/OUT and sync points, adjust fades and gain automation, and create composition proxies.
 - **Shape picture and sound:** use audio/video effects, multichannel routing up to eight channels, crop, shift, rotation and aspect-preserving video placement.
 - **Choose your outputs:** use monitor outputs, NDI or supported Blackmagic hardware, with embedded audio where supported and configured.
-- **Connect show control:** send and receive sACN/Art-Net and MIDI, place DMX/MIDI timeline markers, or control playback through the REST API and Bitfocus Companion module.
+- **Connect show control:** send and receive sACN and MIDI, place DMX/MIDI timeline markers, or control playback through the REST API and Bitfocus Companion module.
 - **Reuse your setup:** save projects and templates with output configuration; use the German or English interface and manuals.
 
 ## Download and install
@@ -45,7 +45,7 @@ Unpack the complete benchmark ZIP and run `dist/HabsterBenchmark.exe`. No CueVis
 
 Use **Focused validation** to check the intended outputs before running the longer **Event** profile. The detected output plan determines the duration. Keep the laptop on mains power and use the displays, drivers and network configuration intended for the event.
 
-Habster Testlab, included with the CueVise installer, provides test signals for **sACN, Art-Net and MIDI**.
+Habster Testlab, included with the CueVise installer, provides test signals for **sACN and MIDI**.
 
 ## Feedback and support
 
